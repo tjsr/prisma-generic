@@ -26,9 +26,9 @@
   },
   "homepage": "https://github.com/tjsr/prisma-generic#readme",
   "devDependencies": {
-    "@prisma/client": "6.15.0",
-    "@prisma/engines": "6.15.0",
-    "prisma": "6.15.0"
+    "@prisma/client": "7.10.1",
+    "@prisma/engines": "7.10.1",
+    "prisma": "8.0.1"
   },
   "engines": {
     "node": "^22.22.2 || >=24.15.0",
