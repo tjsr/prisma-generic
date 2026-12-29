@@ -29,8 +29,6 @@
   },
   "homepage": "https://github.com/tjsr/prisma-generic#readme",
   "devDependencies": {
-    "@prisma/client": "7.10.1",
-    "@prisma/engines": "7.10.1",
     "prisma": "8.0.1"
   },
   "engines": {
@@ -38,9 +36,6 @@
     "npm": ">=12.2.1"
   },
   "allowScripts": {
-    "prisma@6.15.0": true,
-    "@prisma/client@6.15.0": true,
-    "@prisma/engines@7.10.1": true,
     "esbuild@0.28.2": true
   },
   "overrides": {
@@ -65,10 +60,8 @@
     "@isaacs/nonrecursive-glob-match": ">=1.1.13",
     "@oxc-project/types": ">=0.165.1",
     "@prisma/compute-sdk": ">=0.55.0",
-    "@prisma/debug": ">=7.10.1",
     "@prisma/dev": ">=0.27.1",
     "@prisma/engines-version": ">=8.1.0-2.59be4fda12412a79eeb9c2ae727b6aa723593323",
-    "@prisma/get-platform": ">=7.10.1",
     "@prisma/management-api-sdk": ">=1.129.0",
     "@rolldown/binding-android-arm-eabi": ">=1.6.0",
     "@rolldown/binding-android-arm64": ">=1.6.0",
