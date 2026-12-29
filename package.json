@@ -5,11 +5,12 @@
   "main": "index.js",
   "scripts": {
     "docker:build:22": "docker build --build-arg NODE_VERSION=22 -t prisma-generic -f Dockerfile .",
-    "docker:build:24": "docker build --build-arg NODE_VERSION=22 -t prisma-generic -f Dockerfile .",
+    "docker:build:24": "docker build --build-arg NODE_VERSION=24 -t prisma-generic -f Dockerfile .",
     "docker:build:26": "docker build --build-arg NODE_VERSION=26 -t prisma-generic -f Dockerfile .",
     "docker:build": "docker build -t prisma-generic -f Dockerfile .",
     "docker:run": "docker run --name prisma-generic --rm -it prisma-generic",
-    "test": "node --test test/*.test.cjs"
+    "test": "node --test test/*.test.mts",
+    "build": "npm test"
   },
   "repository": {
     "type": "git",
@@ -29,7 +30,9 @@
   },
   "homepage": "https://github.com/tjsr/prisma-generic#readme",
   "devDependencies": {
-    "prisma": "8.0.1"
+    "prisma": "8.0.1",
+    "@prisma/dev": ">=0.27.1",
+    "pg": "8.23.1"
   },
   "engines": {
     "node": "^22.22.2 || >=24.15.0",
