@@ -4,7 +4,7 @@ ARG ALPINE_VERSION=3.23
 ARG NODE_IMAGE=node:${NODE_VERSION}-alpine${ALPINE_VERSION}
 ARG NODE_RUNTIME_IMAGE=node:${NODE_VERSION}-alpine${ALPINE_VERSION}
 FROM ${NODE_IMAGE} AS prisma-base
-ARG NPM_VERSION=12.2.1
+ARG NPM_VERSION=12.2.3
 
 # The optional CA is used only by managed build environments with an HTTPS proxy.
 RUN --mount=type=secret,id=proxy_ca \
