@@ -8,7 +8,9 @@ import { startPrismaDevServer } from '@prisma/dev';
 import pg from 'pg';
 
 interface PackageLock {
-  packages: Record<string, { version: string; bin: { prisma: string } }>;
+  packages: {
+    'node_modules/prisma': { version: string; bin: { prisma: string } };
+  };
 }
 
 const root: string = resolve(import.meta.dirname, '..');
