@@ -1,5 +1,24 @@
 # Agent instructions
 
+## TypeScript
+
+- Always give TypeScript variable declarations explicit, strong types, including
+  `const` and `let` declarations. Use precise interfaces, types, or generics for
+  structured values and function-valued variables; avoid `any` and prefer
+  `unknown` with narrowing when the value's shape is not known.
+- Node's built-in TypeScript support strips types but does not type-check them.
+  Run an appropriate TypeScript type check when a compiler is available.
+
+## Prisma and migration verification
+
+- Check the locked Prisma version and its documentation before changing CLI
+  commands or package assumptions. Prisma 8 does not require application imports
+  of `@prisma/client` or `@prisma/engines`; do not assume they are in the lockfile.
+- `npm run build` and the Docker build run the TypeScript migration smoke test.
+  Keep that test exercising migration application and repeatability against its
+  isolated local database, and keep the image's default migration command aligned
+  with the locked Prisma CLI.
+
 ## npm verification and private dependencies
 
 Follow the [shared TJSR policy][tjsr-npm-policy]. These essentials apply even when
